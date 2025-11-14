@@ -15,7 +15,7 @@ int	main(void)
 
 	// Set channel to ADC0(PC0/RV1) (doc Table 24-4.)
 	// Those are default, but set for consistency.
-	ADMUX &= ~(MUX3 | MUX2 | MUX1 | MUX0);
+	ADMUX &= ~(BV(MUX3) | BV(MUX2) | BV(MUX1) | BV(MUX0));
 
 	// Set prescaler to 128 (doc Table 24-5.)
 	// The ADC need a clock source between 50kHz and 200kHz, a prescaler of 128
